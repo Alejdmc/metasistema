@@ -1,0 +1,27 @@
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.metasistema.controller.TransaccionController">
+
+    <Label text="Gestión de Transacciones"/>
+
+    <ComboBox fx:id="comboTercero"/>
+    <ComboBox fx:id="comboRecurso"/>
+
+    <Button text="Abrir" onAction="#abrirTransaccion"/>
+    <Button text="Cerrar" onAction="#cerrarTransaccion"/>
+
+    <TableView fx:id="tablaTransacciones">
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colEstado" text="Estado"/>
+            <TableColumn fx:id="colValor" text="Valor"/>
+        </columns>
+    </TableView>
+
+</VBox>

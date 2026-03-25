@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.metasistema.controller.MenuController">
+
+    <Label text="MENÚ PRINCIPAL" style="-fx-font-size: 20;" />
+
+    <Button text="Nueva Transacción" onAction="#irTransaccion"/>
+    <Button text="Salir" onAction="#salir"/>
+
+</VBox>
